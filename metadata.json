@@ -1,0 +1,6 @@
+{
+  "name": "AURUMX — Gold & Silver Live Intelligence",
+  "description": "Your World of Gold & Silver Intelligence. Live XAU/XAG spot prices, India city bullion rates, interactive charts, tax calculators, price alerts, and Gemini-powered market intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

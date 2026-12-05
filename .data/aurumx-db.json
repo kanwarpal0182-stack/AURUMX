@@ -1,0 +1,98 @@
+{
+  "users": [],
+  "sessions": [],
+  "passwordResets": [],
+  "alerts": [],
+  "calculations": [],
+  "news": [
+    {
+      "id": "news-1",
+      "title": "Central Bank Bullion Accumulation Supports Global Gold Floor Above Key Technical Zones",
+      "summary": "Sovereign reserve diversification across emerging economies continues to absorb physical LBMA bars despite intermittent US Treasury yield volatility.",
+      "content": "Reserve managers across Asia and Eastern Europe maintained steady net additions to gold reserves through recent quarters, reinforcing institutional demand on dips. Analysts note that physical settlement flows in London and Shanghai have partially decoupled gold from short-term real-rate swings, while India import demand responds sensitively to customs duty adjustments and festive jewellery restocking.",
+      "category": "Gold News",
+      "source": "AURUMX Research Desk",
+      "imageUrl": "/src/assets/images/gold_bar_craft_1796451748922.jpg",
+      "publishedAt": "2026-12-04T09:30:00Z",
+      "featured": true
+    },
+    {
+      "id": "news-2",
+      "title": "Industrial Solar & Electronics Fabrication Tighten Physical Silver Supply Balances",
+      "summary": "Photovoltaic cell manufacturing and high-efficiency grid components keep silver industrial offtake elevated alongside COMEX futures positioning.",
+      "content": "Silver continues to exhibit dual-character volatility as both a monetary precious metal and a critical industrial input. Rising photovoltaic silver paste intensity in next-generation N-type solar cells, combined with constrained primary mine supply growth, has kept the Gold-to-Silver ratio closely watched by institutional commodity desks.",
+      "category": "Silver News",
+      "source": "AURUMX Metals Desk",
+      "imageUrl": "/src/assets/images/silver_ingot_macro_1796451748858.jpg",
+      "publishedAt": "2026-12-04T07:15:00Z",
+      "featured": true
+    },
+    {
+      "id": "news-3",
+      "title": "Mumbai Zaveri Bazaar & MCX Bullion Spreads Narrow Amid Steady Rupee Trading",
+      "summary": "Domestic 24K and 22K gold landed parity tracks international spot conversion closely as USD/INR holds a tight interbank range.",
+      "content": "Spot bullion dealers across Mumbai, Ahmedabad, and Delhi reported balanced two-way physical quoting this week. With India’s 6% effective import tariff structure established, domestic MCX near-month futures and retail jeweller benchmarks reflect currency translation and seasonal retail premiums more transparently.",
+      "category": "RBI Updates",
+      "source": "AURUMX India Desk",
+      "imageUrl": "/src/assets/images/mumbai_bullion_hub_1796451749386.jpg",
+      "publishedAt": "2026-12-03T16:45:00Z",
+      "featured": false
+    },
+    {
+      "id": "news-4",
+      "title": "Global CPI Prints & Sovereign Debt Issuance Drive Hedging Flows Into Hard Assets",
+      "summary": "Fixed-income desks monitor sticky core services inflation and central bank liquidity guidance for cues on real-yield direction.",
+      "content": "Precious metals remain a primary portfolio hedge against fiscal expansion and currency debasement risks. Institutional allocators compare gold’s drawdown resilience against equities and sovereign bonds while silver attracts tactical momentum capital during reflationary impulses.",
+      "category": "Inflation Updates",
+      "source": "AURUMX Macro Watch",
+      "imageUrl": "/src/assets/images/aurumx_bullion_hero_1796451748812.jpg",
+      "publishedAt": "2026-12-03T11:20:00Z",
+      "featured": false
+    },
+    {
+      "id": "news-5",
+      "title": "COMEX Vault Inventories and London OTC Liquidity Conditions Remain Under Focus",
+      "summary": "Exchange-for-physical (EFP) spreads and registered warehouse stocks signal active hedging by commercial bullion banks.",
+      "content": "Commercial clearing members on COMEX maintained elevated open interest across active gold and silver contract months. Market participants monitor EFP differentials between New York futures and London loco spot for early signs of physical delivery tightness.",
+      "category": "International Market News",
+      "source": "AURUMX Global Desk",
+      "imageUrl": "/src/assets/images/gold_bar_craft_1796451748922.jpg",
+      "publishedAt": "2026-12-02T14:10:00Z",
+      "featured": false
+    },
+    {
+      "id": "news-6",
+      "title": "Understanding Making Charges, BIS Hallmark HUID & 3% GST in Indian Gold Pricing",
+      "summary": "A structural breakdown of how raw 24K bullion parity translates into 22K and 18K retail jewellery invoices across Indian cities.",
+      "content": "When comparing published bullion rates against showroom invoices, buyers should separate the metal value (weight multiplied by purity-adjusted 24K/22K/18K rate), fabrication or making charges (typically 6%–18% depending on craftsmanship), and mandatory 3% GST on the combined subtotal.",
+      "category": "Precious Metals Analysis",
+      "source": "AURUMX Consumer Intelligence",
+      "imageUrl": "/src/assets/images/mumbai_bullion_hub_1796451749386.jpg",
+      "publishedAt": "2026-12-01T10:00:00Z",
+      "featured": false
+    }
+  ],
+  "siteConfig": {
+    "announcement": "",
+    "seoTitle": "AURUMX — Live Gold & Silver Market Intelligence",
+    "seoDescription": "Track live XAU/XAG spot prices, 24K/22K/18K India city bullion rates, interactive charts, tax calculators, and AI market intelligence.",
+    "maintenanceMode": false,
+    "providerPriority": [
+      "Gold-API",
+      "Swissquote",
+      "Yahoo Finance COMEX",
+      "Frankfurter ECB"
+    ]
+  },
+  "adminClaimHash": null,
+  "analytics": {
+    "pageViews": {
+      "/": 142,
+      "/live-gold-rate": 89,
+      "/gold-rate-india": 115,
+      "/gold-calculator": 76
+    },
+    "apiRequests": 0,
+    "aiQueries": 0
+  }
+}
